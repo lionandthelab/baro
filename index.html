@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="ko" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>바로 (Baro): 구독 없는 21가지 일상 도구</title>
+  <meta name="description" content="광고·추적·가입 없이 기기 내부에서 작동하는 21가지 일상 유틸리티. 외부 폰트 호출 없는 정적 페이지입니다.">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">본문으로 건너뛰기</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="wordmark" href="#top">
+        <span data-i18n="wordmark">바로</span>
+        <span class="wordmark-sub" data-i18n="wordmarkSub">Baro</span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="#catalog" data-jump-filter="free" data-i18n="navFree">무료 12종</a>
+        <a href="#catalog" data-jump-filter="all" data-i18n="navAll">전체 21종</a>
+        <a href="#why" data-i18n="navWhy">원칙</a>
+        <a href="#faq" data-i18n="navFaq">질문</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="언어 선택">
+        <button type="button" class="lang-btn" data-lang="ko" aria-pressed="true">한국어</button>
+        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">العربية</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="hero-title" data-i18n="heroTitle">구독 없는 21가지 일상 도구</h1>
+          <p class="hero-lead" data-i18n="heroLead">광고·추적·가입 없이 기기 안에서 작동합니다. 19종은 네트워크 권한 자체가 없으며, 2종 예외는 아래 FAQ에 투명하게 적었습니다.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="#catalog" data-jump-filter="free" data-i18n="ctaFree">무료 12종 바로 보기</a>
+            <a class="btn btn--secondary" href="#catalog" data-jump-filter="all" data-i18n="ctaAll">전체 21종 탐색</a>
+          </div>
+          <div class="hero-figures">
+            <div>
+              <div class="fig-num" data-i18n="fig1Num">21</div>
+              <div class="fig-label" data-i18n="fig1Lbl">오프라인 중심 도구</div>
+            </div>
+            <div>
+              <div class="fig-num" data-i18n="fig2Num">12</div>
+              <div class="fig-label" data-i18n="fig2Lbl">무료 다운로드 (9종 완전 무료)</div>
+            </div>
+            <div>
+              <div class="fig-num" data-i18n="fig3Num">6</div>
+              <div class="fig-label" data-i18n="fig3Lbl">언어와 아랍어 RTL</div>
+            </div>
+          </div>
+        </div>
+        <div class="hero-screens">
+          <figure class="hero-shot">
+            <img src="assets/shots/ko/scanner.jpg" data-shot="scanner" data-alt-ko="바로 문서 스캐너 UI" data-alt-en="Doc Scanner UI" data-alt-ar="واجهة ماسح المستندات" alt="바로 문서 스캐너 UI" width="280" height="607">
+          </figure>
+          <figure class="hero-shot hero-shot--center">
+            <img src="assets/shots/ko/level.jpg" data-shot="level" data-alt-ko="바로 수평계 UI" data-alt-en="Bubble Level UI" data-alt-ar="واجهة ميزان الماء" alt="바로 수평계 UI" width="280" height="607">
+          </figure>
+          <figure class="hero-shot">
+            <img src="assets/shots/ko/convert.jpg" data-shot="convert" data-alt-ko="바로 단위 변환기 UI" data-alt-en="Unit Converter UI" data-alt-ar="واجهة محول الوحدات" alt="바로 단위 변환기 UI" width="280" height="607">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="why">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="whyTitle">왜 직접 21개를 만들었나</h2>
+          <p class="section-desc" data-i18n="whyDesc">단순한 스캐너와 QR 앱에 주간 구독과 전면 광고가 붙는 현실이 지겨웠습니다.</p>
+        </div>
+        <div class="plates-grid">
+          <div class="plate">
+            <h3 class="plate-title" data-i18n="p1Title">일반 구독 유틸리티</h3>
+            <ul class="plate-list">
+              <li><span class="plate-key" data-i18n="p1k1">결제</span><span class="plate-val" data-i18n="p1v1">매주 또는 매달 자동 결제 유도</span></li>
+              <li><span class="plate-key" data-i18n="p1k2">광고</span><span class="plate-val" data-i18n="p1v2">실행할 때마다 전면 광고 대기</span></li>
+              <li><span class="plate-key" data-i18n="p1k3">데이터</span><span class="plate-val" data-i18n="p1v3">계정 가입과 외부 클라우드 업로드</span></li>
+              <li><span class="plate-key" data-i18n="p1k4">오프라인</span><span class="plate-val" data-i18n="p1v4">인터넷 끊기면 주요 기능 중단</span></li>
+            </ul>
+          </div>
+          <div class="plate plate--baro">
+            <h3 class="plate-title" data-i18n="p2Title">바로 / Baro</h3>
+            <ul class="plate-list">
+              <li><span class="plate-key" data-i18n="p2k1">결제</span><span class="plate-val" data-i18n="p2v1">9종 완전 무료 · 선택 팩/Pro도 1회 $0.99~$3.99</span></li>
+              <li><span class="plate-key" data-i18n="p2k2">광고</span><span class="plate-val" data-i18n="p2v2">광고 SDK와 추적 코드 0개 (이 페이지도 외부 폰트 호출 없음)</span></li>
+              <li><span class="plate-key" data-i18n="p2k3">데이터</span><span class="plate-val" data-i18n="p2v3">가입 없음, 기기 내부에만 저장</span></li>
+              <li><span class="plate-key" data-i18n="p2k4">오프라인</span><span class="plate-val" data-i18n="p2v4">19종 인터넷 권한 제거 (2종 예외 아래 명시)</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="catalog">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="catTitle">전체 21종 카탈로그</h2>
+          <p class="section-desc" data-i18n="catDesc">iOS와 Android에서 동일한 프라이버시 원칙으로 운영합니다. 언어 전환 시 앱 화면 캡처도 함께 바뀝니다.</p>
+        </div>
+
+        <div class="catalog-controls">
+          <div class="filter-tabs" role="group" aria-label="가격 필터">
+            <button type="button" class="filter-tab" data-filter="all" aria-pressed="true" data-i18n="tabAll">전체 21</button>
+            <button type="button" class="filter-tab" data-filter="free" aria-pressed="false" data-i18n="tabFree">무료 다운로드 12</button>
+            <button type="button" class="filter-tab" data-filter="pro" aria-pressed="false" data-i18n="tabPro">심화 / 유료 9</button>
+          </div>
+          <input type="search" id="app-search" class="search-input" placeholder="도구 이름으로 검색 (예: 수평계, QR)" aria-label="도구 검색" data-i18n-ph="searchPh">
+        </div>
+
+        <div class="app-grid" id="app-grid">
+          <article class="app-item" data-tier="free" data-short="counter" data-search="counter 바로 카운터 just tap counter عدّاد النقرات فوراً 탭 한 번으로 수량, 루틴, 경기 점수를 세는 계수기 single, multi-counter, and scoreboard modes with haptics. عداد مفرد ومتعدد ولوحة نتائج تعمل دون إنترنت.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/counter.jpg" data-shot="counter" data-alt-ko="바로 카운터" data-alt-en="Just Tap Counter" data-alt-ar="عدّاد النقرات فوراً" alt="바로 카운터" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 카운터" data-en="Just Tap Counter" data-ar="عدّاد النقرات فوراً">바로 카운터</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pack">iOS 무료 · Play 무료(선택 팩)</span>
+              <p class="app-summary" data-ko="탭 한 번으로 수량, 루틴, 경기 점수를 세는 계수기" data-en="Single, multi-counter, and scoreboard modes with haptics." data-ar="عداد مفرد ومتعدد ولوحة نتائج تعمل دون إنترنت.">탭 한 번으로 수량, 루틴, 경기 점수를 세는 계수기</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6799450143" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.counter" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="qr" data-search="qr 바로 qr 스캐너 just qr scanner ماسح qr فوراً 악성 링크 사전 검사와 와이파이 접속 바코드 스캔·생성 scan and create qr codes with offline link checks. امسح وأنشئ رموز qr مع فحص الروابط محلياً.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/qr.jpg" data-shot="qr" data-alt-ko="바로 QR 스캐너" data-alt-en="Just QR Scanner" data-alt-ar="ماسح QR فوراً" alt="바로 QR 스캐너" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 QR 스캐너" data-en="Just QR Scanner" data-ar="ماسح QR فوراً">바로 QR 스캐너</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="악성 링크 사전 검사와 와이파이 접속 바코드 스캔·생성" data-en="Scan and create QR codes with offline link checks." data-ar="امسح وأنشئ رموز QR مع فحص الروابط محلياً.">악성 링크 사전 검사와 와이파이 접속 바코드 스캔·생성</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6777393286" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.qr" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="banner" data-search="banner 바로 전광판 just led banner لافتة led فوراً 콘서트와 공항에서 한눈에 띄는 풀스크린 led 응원 전광판 full-screen scrolling neon and dot-matrix text display. لافتة نصية بملء الشاشة مع دعم العربية المتصل.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/banner.jpg" data-shot="banner" data-alt-ko="바로 전광판" data-alt-en="Just LED Banner" data-alt-ar="لافتة LED فوراً" alt="바로 전광판" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 전광판" data-en="Just LED Banner" data-ar="لافتة LED فوراً">바로 전광판</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pack">iOS 무료 · Play 무료(선택 팩)</span>
+              <p class="app-summary" data-ko="콘서트와 공항에서 한눈에 띄는 풀스크린 LED 응원 전광판" data-en="Full-screen scrolling neon and dot-matrix text display." data-ar="لافتة نصية بملء الشاشة مع دعم العربية المتصل.">콘서트와 공항에서 한눈에 띄는 풀스크린 LED 응원 전광판</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6801834150" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.banner" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="pick" data-search="pick 바로 뽑기 just random picker قرعة فوراً 광고와 대기 시간 없이 뽑기, 순서, 팀 짜기 즉시 실행 instant draws, turn order, and fair team splits. سحب عشوائي وترتيب أدوار وتقسيم فرق فوراً.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/pick.jpg" data-shot="pick" data-alt-ko="바로 뽑기" data-alt-en="Just Random Picker" data-alt-ar="قرعة فوراً" alt="바로 뽑기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 뽑기" data-en="Just Random Picker" data-ar="قرعة فوراً">바로 뽑기</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="광고와 대기 시간 없이 뽑기, 순서, 팀 짜기 즉시 실행" data-en="Instant draws, turn order, and fair team splits." data-ar="سحب عشوائي وترتيب أدوار وتقسيم فرق فوراً.">광고와 대기 시간 없이 뽑기, 순서, 팀 짜기 즉시 실행</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6801835059" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.pick" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="convert" data-search="convert 바로 단위 변환기 just unit converter محوّل الوحدات فوراً 평, 돈, 근부터 미터법과 신발 사이즈까지 두 번 눌러 환산 exact conversions for everyday metric, imperial, and regional units. تحويل دقيق وسريع للوحدات اليومية دون اتصال.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/convert.jpg" data-shot="convert" data-alt-ko="바로 단위 변환기" data-alt-en="Just Unit Converter" data-alt-ar="محوّل الوحدات فوراً" alt="바로 단위 변환기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 단위 변환기" data-en="Just Unit Converter" data-ar="محوّل الوحدات فوراً">바로 단위 변환기</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="평, 돈, 근부터 미터법과 신발 사이즈까지 두 번 눌러 환산" data-en="Exact conversions for everyday metric, imperial, and regional units." data-ar="تحويل دقيق وسريع للوحدات اليومية دون اتصال.">평, 돈, 근부터 미터법과 신발 사이즈까지 두 번 눌러 환산</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6801835628" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.convert" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="memo" data-search="memo 바로 메모위젯 just sticky notes ملاحظات فوراً 홈 화면에 바로 붙이는 5슬롯 포스트잇 위젯 메모장 five color-coded sticky note slots linked to home widgets. خمس بطاقات ملاحظات متصلة مباشرة بأدوات الشاشة.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/memo.jpg" data-shot="memo" data-alt-ko="바로 메모위젯" data-alt-en="Just Sticky Notes" data-alt-ar="ملاحظات فوراً" alt="바로 메모위젯" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 메모위젯" data-en="Just Sticky Notes" data-ar="ملاحظات فوراً">바로 메모위젯</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="홈 화면에 바로 붙이는 5슬롯 포스트잇 위젯 메모장" data-en="Five color-coded sticky note slots linked to home widgets." data-ar="خمس بطاقات ملاحظات متصلة مباشرة بأدوات الشاشة.">홈 화면에 바로 붙이는 5슬롯 포스트잇 위젯 메모장</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6801834841" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.memo" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="scrub" data-search="scrub 바로 메타데이터 지우기 just metadata cleaner مسح البيانات فوراً 중고거래나 공유 전 사진의 위치 정보와 촬영 정보 삭제 remove gps location and exif camera tags losslessly. أزل بيانات الموقع والكاميرا من الصور قبل مشاركتها.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/scrub.jpg" data-shot="scrub" data-alt-ko="바로 메타데이터 지우기" data-alt-en="Just Metadata Cleaner" data-alt-ar="مسح البيانات فوراً" alt="바로 메타데이터 지우기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 메타데이터 지우기" data-en="Just Metadata Cleaner" data-ar="مسح البيانات فوراً">바로 메타데이터 지우기</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="중고거래나 공유 전 사진의 위치 정보와 촬영 정보 삭제" data-en="Remove GPS location and Exif camera tags losslessly." data-ar="أزل بيانات الموقع والكاميرا من الصور قبل مشاركتها.">중고거래나 공유 전 사진의 위치 정보와 촬영 정보 삭제</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6816070500" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.scrub" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="level" data-search="level 바로 수평계 just bubble level ميزان الماء فوراً 선반과 액자를 맞추는 2축 버블 수평계 및 모서리 각도기 surface bubble, edge inclinometer, hold, and 180-degree calibration. ميزان سطح وزاوية دقيق مع تثبيت القراءة ومعايرة.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/level.jpg" data-shot="level" data-alt-ko="바로 수평계" data-alt-en="Just Bubble Level" data-alt-ar="ميزان الماء فوراً" alt="바로 수평계" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 수평계" data-en="Just Bubble Level" data-ar="ميزان الماء فوراً">바로 수평계</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="선반과 액자를 맞추는 2축 버블 수평계 및 모서리 각도기" data-en="Surface bubble, edge inclinometer, hold, and 180-degree calibration." data-ar="ميزان سطح وزاوية دقيق مع تثبيت القراءة ومعايرة.">선반과 액자를 맞추는 2축 버블 수평계 및 모서리 각도기</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6777393440" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.level" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="shift" data-search="shift 바로 근무표 just shift calendar جدول المناوبات فوراً 3교대와 4조 3교대 패턴을 원터치로 입력하는 근무 달력 shift rotation calendar with presets, stats, and widgets. تقويم مناوبات جاهز بالقوالب والإحصاءات دون اتصال.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/shift.jpg" data-shot="shift" data-alt-ko="바로 근무표" data-alt-en="Just Shift Calendar" data-alt-ar="جدول المناوبات فوراً" alt="바로 근무표" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 근무표" data-en="Just Shift Calendar" data-ar="جدول المناوبات فوراً">바로 근무표</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pack">iOS 무료 · Play 무료(선택 팩)</span>
+              <p class="app-summary" data-ko="3교대와 4조 3교대 패턴을 원터치로 입력하는 근무 달력" data-en="Shift rotation calendar with presets, stats, and widgets." data-ar="تقويم مناوبات جاهز بالقوالب والإحصاءات دون اتصال.">3교대와 4조 3교대 패턴을 원터치로 입력하는 근무 달력</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6801835866" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.shift" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="snore" data-search="snore 바로 코골이 기록 just snore log مسجل الشخير فوراً 밤새 코골이를 기기 안에서만 감지하고 7일 뒤 자동 삭제 on-device overnight snore log with automatic 7-night cleanup. تسجيل الشخير محلياً فقط مع حذف تلقائي بعد 7 ليالٍ.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/snore.jpg" data-shot="snore" data-alt-ko="바로 코골이 기록" data-alt-en="Just Snore Log" data-alt-ar="مسجل الشخير فوراً" alt="바로 코골이 기록" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 코골이 기록" data-en="Just Snore Log" data-ar="مسجل الشخير فوراً">바로 코골이 기록</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="밤새 코골이를 기기 안에서만 감지하고 7일 뒤 자동 삭제" data-en="On-device overnight snore log with automatic 7-night cleanup." data-ar="تسجيل الشخير محلياً فقط مع حذف تلقائي بعد 7 ليالٍ.">밤새 코골이를 기기 안에서만 감지하고 7일 뒤 자동 삭제</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6782669159" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.snore" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="posture" data-search="posture 바로 자세 체크 just posture check مراقبة الجلسة فوراً 영상 저장 없이 옆모습 골격만 보고 진동으로 알려주는 자세 앱 on-device skeleton posture alerts without saving video. تنبيهات الوضعية بهيكل عظمي فقط دون حفظ الفيديو.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/posture.jpg" data-shot="posture" data-alt-ko="바로 자세 체크" data-alt-en="Just Posture Check" data-alt-ar="مراقبة الجلسة فوراً" alt="바로 자세 체크" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 자세 체크" data-en="Just Posture Check" data-ar="مراقبة الجلسة فوراً">바로 자세 체크</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="영상 저장 없이 옆모습 골격만 보고 진동으로 알려주는 자세 앱" data-en="On-device skeleton posture alerts without saving video." data-ar="تنبيهات الوضعية بهيكل عظمي فقط دون حفظ الفيديو.">영상 저장 없이 옆모습 골격만 보고 진동으로 알려주는 자세 앱</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6782669499" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.posture" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="free" data-short="reps" data-search="reps 바로 운동 횟수 just rep counter عدّاد التمارين فوراً 푸시업과 스쿼트 횟수를 골격 인식으로 자동 카운트 automatic camera rep counting plus manual tap mode. عد التمارين تلقائياً بالكاميرا أو باللمس اليدوي.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/reps.jpg" data-shot="reps" data-alt-ko="바로 운동 횟수" data-alt-en="Just Rep Counter" data-alt-ar="عدّاد التمارين فوراً" alt="바로 운동 횟수" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 운동 횟수" data-en="Just Rep Counter" data-ar="عدّاد التمارين فوراً">바로 운동 횟수</h3>
+              <span class="tier-tag tier-tag--free" data-i18n-tier="free_pure">양대 마켓 완전 무료</span>
+              <p class="app-summary" data-ko="푸시업과 스쿼트 횟수를 골격 인식으로 자동 카운트" data-en="Automatic camera rep counting plus manual tap mode." data-ar="عد التمارين تلقائياً بالكاميرا أو باللمس اليدوي.">푸시업과 스쿼트 횟수를 골격 인식으로 자동 카운트</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6782669036" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.reps" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="scanner" data-search="scanner 바로 문서 스캐너 just doc scanner ماسح المستندات فوراً 워터마크와 구독 없이 깨끗한 다중 페이지 pdf 문서 스캔 clean multi-page pdf scans with zero watermarks or uploads. مسح مستندات pdf متعددة الصفحات بلا علامات مائية.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/scanner.jpg" data-shot="scanner" data-alt-ko="바로 문서 스캐너" data-alt-en="Just Doc Scanner" data-alt-ar="ماسح المستندات فوراً" alt="바로 문서 스캐너" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 문서 스캐너" data-en="Just Doc Scanner" data-ar="ماسح المستندات فوراً">바로 문서 스캐너</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="워터마크와 구독 없이 깨끗한 다중 페이지 PDF 문서 스캔" data-en="Clean multi-page PDF scans with zero watermarks or uploads." data-ar="مسح مستندات PDF متعددة الصفحات بلا علامات مائية.">워터마크와 구독 없이 깨끗한 다중 페이지 PDF 문서 스캔</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6773306838" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.scanner" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="magnifier" data-search="magnifier 바로 돋보기 just zoom magnifier مكبّر فوراً 고배율 카메라 확대, 손전등, 고대비 필터, 오프라인 ocr zoom camera, high-contrast filters, freeze, and offline ocr. تكبير واضح مع فلاتر تباين عالٍ وقراءة نص محلية.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/magnifier.jpg" data-shot="magnifier" data-alt-ko="바로 돋보기" data-alt-en="Just Zoom Magnifier" data-alt-ar="مكبّر فوراً" alt="바로 돋보기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 돋보기" data-en="Just Zoom Magnifier" data-ar="مكبّر فوراً">바로 돋보기</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="고배율 카메라 확대, 손전등, 고대비 필터, 오프라인 OCR" data-en="Zoom camera, high-contrast filters, freeze, and offline OCR." data-ar="تكبير واضح مع فلاتر تباين عالٍ وقراءة نص محلية.">고배율 카메라 확대, 손전등, 고대비 필터, 오프라인 OCR</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6773216933" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.magnifier" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="translator" data-search="translator 바로 번역기 just translator مترجم فوراً 최초 언어팩(약 30mb) 다운로드 후 오프라인으로 번역·음성 읽기 on-device translation after a one-time ~30 mb language pack download. ترجمة محلية دون إنترنت بعد تنزيل حزمة اللغة (حوالي 30mb) مرة واحدة.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/translator.jpg" data-shot="translator" data-alt-ko="바로 번역기" data-alt-en="Just Translator" data-alt-ar="مترجم فوراً" alt="바로 번역기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 번역기" data-en="Just Translator" data-ar="مترجم فوراً">바로 번역기</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="최초 언어팩(약 30MB) 다운로드 후 오프라인으로 번역·음성 읽기" data-en="On-device translation after a one-time ~30 MB language pack download." data-ar="ترجمة محلية دون إنترنت بعد تنزيل حزمة اللغة (حوالي 30MB) مرة واحدة.">최초 언어팩(약 30MB) 다운로드 후 오프라인으로 번역·음성 읽기</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6773306452" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.translator" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="metronome" data-search="metronome 바로 메트로놈 just beat metronome ميترونوم فوراً 30~300 bpm 정밀 박자기, 탭 템포, 워치 연동 (android 선택 youtube bpm 조회) precision 30–300 bpm metronome (optional youtube bpm lookup on android). ميترونوم دقيق من 30 إلى 300 نبضة مع دعم الساعة (بحث youtube اختياري على android).">
+            <div class="app-shot">
+              <img src="assets/shots/ko/metronome.jpg" data-shot="metronome" data-alt-ko="바로 메트로놈" data-alt-en="Just Beat Metronome" data-alt-ar="ميترونوم فوراً" alt="바로 메트로놈" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 메트로놈" data-en="Just Beat Metronome" data-ar="ميترونوم فوراً">바로 메트로놈</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="30~300 BPM 정밀 박자기, 탭 템포, 워치 연동 (Android 선택 YouTube BPM 조회)" data-en="Precision 30–300 BPM metronome (optional YouTube BPM lookup on Android)." data-ar="ميترونوم دقيق من 30 إلى 300 نبضة مع دعم الساعة (بحث YouTube اختياري على Android).">30~300 BPM 정밀 박자기, 탭 템포, 워치 연동 (Android 선택 YouTube BPM 조회)</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6777393662" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.metronome" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="tuner" data-search="tuner 바로 튜너 just pitch tuner موالف الآلات فوراً 기타, 우쿨렐레, 바이올린을 맞추는 고정밀 오프라인 튜너 chromatic needle tuner with instrument presets and reference tone. موالف دقيق للجيتار والعود والكمان دون اتصال.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/tuner.jpg" data-shot="tuner" data-alt-ko="바로 튜너" data-alt-en="Just Pitch Tuner" data-alt-ar="موالف الآلات فوراً" alt="바로 튜너" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 튜너" data-en="Just Pitch Tuner" data-ar="موالف الآلات فوراً">바로 튜너</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="기타, 우쿨렐레, 바이올린을 맞추는 고정밀 오프라인 튜너" data-en="Chromatic needle tuner with instrument presets and reference tone." data-ar="موالف دقيق للجيتار والعود والكمان دون اتصال.">기타, 우쿨렐레, 바이올린을 맞추는 고정밀 오프라인 튜너</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6775906542" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.tuner" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="cards" data-search="cards 바로 단어 암기 카드 just study flashcards بطاقات المراجعة فوراً 간격 반복 복습, 퀴즈, 기본 어휘팩, csv 가져오기 지원 spaced-repetition flashcards with built-in decks and csv import. بطاقات استذكار بالتكرار المتباعد مع استيراد csv.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/cards.jpg" data-shot="cards" data-alt-ko="바로 단어 암기 카드" data-alt-en="Just Study Flashcards" data-alt-ar="بطاقات المراجعة فوراً" alt="바로 단어 암기 카드" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 단어 암기 카드" data-en="Just Study Flashcards" data-ar="بطاقات المراجعة فوراً">바로 단어 암기 카드</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="간격 반복 복습, 퀴즈, 기본 어휘팩, CSV 가져오기 지원" data-en="Spaced-repetition flashcards with built-in decks and CSV import." data-ar="بطاقات استذكار بالتكرار المتباعد مع استيراد CSV.">간격 반복 복습, 퀴즈, 기본 어휘팩, CSV 가져오기 지원</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6775906948" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.cards" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="listen" data-search="listen 바로 소리 알림 just sound alert معرف الأصوات فوراً 초인종, 아기 울음, 경보음 15종을 기기에서 감지해 진동 알림 on-device alerts for doorbells, alarms, and baby cries. تنبيهات اهتزاز محلية لجرس الباب والإنذار وبكاء الطفل.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/listen.jpg" data-shot="listen" data-alt-ko="바로 소리 알림" data-alt-en="Just Sound Alert" data-alt-ar="معرف الأصوات فوراً" alt="바로 소리 알림" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 소리 알림" data-en="Just Sound Alert" data-ar="معرف الأصوات فوراً">바로 소리 알림</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_only">Play 무료 · iOS $0.99</span>
+              <p class="app-summary" data-ko="초인종, 아기 울음, 경보음 15종을 기기에서 감지해 진동 알림" data-en="On-device alerts for doorbells, alarms, and baby cries." data-ar="تنبيهات اهتزاز محلية لجرس الباب والإنذار وبكاء الطفل.">초인종, 아기 울음, 경보음 15종을 기기에서 감지해 진동 알림</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6775907112" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.listen" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="decibel" data-search="decibel 바로 소음측정기 just decibel meter مقياس الضوضاء فوراً 실시간 db 수치, 안전 노출 시간, 최소·평균·최대 그래프 real-time db meter with exposure guide and rolling graph. قياس الضوضاء لحظياً مع رسم بياني ودليل أمان.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/decibel.jpg" data-shot="decibel" data-alt-ko="바로 소음측정기" data-alt-en="Just Decibel Meter" data-alt-ar="مقياس الضوضاء فوراً" alt="바로 소음측정기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 소음측정기" data-en="Just Decibel Meter" data-ar="مقياس الضوضاء فوراً">바로 소음측정기</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="실시간 dB 수치, 안전 노출 시간, 최소·평균·최대 그래프" data-en="Real-time dB meter with exposure guide and rolling graph." data-ar="قياس الضوضاء لحظياً مع رسم بياني ودليل أمان.">실시간 dB 수치, 안전 노출 시간, 최소·평균·최대 그래프</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6779881299" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.decibel" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+          <article class="app-item" data-tier="pro" data-short="scribe" data-search="scribe 바로 음성 받아쓰기 just voice notes تحويل الصوت لنص فوراً 회의와 강의 음성을 서버 전송 없이 텍스트로 정리하는 메모 on-device speech-to-text notes that never leave your phone. تحويل الكلام إلى نص محلياً دون مغادرة الهاتف.">
+            <div class="app-shot">
+              <img src="assets/shots/ko/scribe.jpg" data-shot="scribe" data-alt-ko="바로 음성 받아쓰기" data-alt-en="Just Voice Notes" data-alt-ar="تحويل الصوت لنص فوراً" alt="바로 음성 받아쓰기" loading="lazy" width="280" height="607">
+            </div>
+            <div class="app-body">
+              <h3 class="app-name" data-ko="바로 음성 받아쓰기" data-en="Just Voice Notes" data-ar="تحويل الصوت لنص فوراً">바로 음성 받아쓰기</h3>
+              <span class="tier-tag tier-tag--pro" data-i18n-tier="pro_iap">Play 무료(선택 Pro) · iOS $0.99</span>
+              <p class="app-summary" data-ko="회의와 강의 음성을 서버 전송 없이 텍스트로 정리하는 메모" data-en="On-device speech-to-text notes that never leave your phone." data-ar="تحويل الكلام إلى نص محلياً دون مغادرة الهاتف.">회의와 강의 음성을 서버 전송 없이 텍스트로 정리하는 메모</p>
+              <div class="app-links">
+                <a class="btn btn--sm btn--store-ios" href="https://apps.apple.com/app/id6775662576" target="_blank" rel="noopener">App Store</a>
+                <a class="btn btn--sm btn--store-play" href="https://play.google.com/store/apps/details?id=com.omitkit.scribe" target="_blank" rel="noopener">Google Play</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden data-i18n="empty">조건에 맞는 도구가 없습니다. 검색어를 지우고 다시 확인해 보세요.</div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="faqTitle">자주 묻는 질문</h2>
+          <p class="section-desc" data-i18n="faqDesc">설치 전에 확인하시면 좋은 네트워크 예외와 결제 구조를 그대로 적었습니다.</p>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <h3 class="faq-q" data-i18n="q1">진짜 비행기 모드에서 되나요? 예외는 없나요?</h3>
+            <p class="faq-a" data-i18n="a1">21종 중 19종은 Android manifest에서도 INTERNET 권한을 제거한 완전 오프라인 앱이며, 모든 앱에 광고·분석 SDK가 없습니다. 예외는 2건입니다: (1) 번역기는 최초 1회 언어당 약 30MB 오프라인 번역 팩 다운로드 시 인터넷이 필요하며, 다운로드 후에는 오프라인으로 작동합니다. (2) Android 메트로놈은 선택 기능인 YouTube 링크 BPM 조회용 인터넷 권한이 있습니다(기본 박자·트레이너는 오프라인 작동, iOS는 네트워크 호출 없음).</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q" data-i18n="q2">무료 12종과 인앱 구매(IAP) 구조는 어떻게 되나요?</h3>
+            <p class="faq-a" data-i18n="a2">iOS는 12종이 $0.00(인앱 구매 0), 9종이 $0.99입니다. Google Play는 21종 모두 무료 다운로드이며, 10종은 인앱 구매가 아예 없습니다(Track A 9종 + 소리 알림). 나머지 11종에는 선택적 1회성 확장 팩 또는 Pro($0.99~$3.99)가 있습니다: 카운터·전광판·음성 받아쓰기 $0.99, 근무표·돋보기·암기 카드·번역기·소음측정기 $1.99, 메트로놈·튜너 $2.99, 문서 스캐너 $3.99.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q" data-i18n="q3">iOS와 Android 기능이 같은가요?</h3>
+            <p class="faq-a" data-i18n="a3">21종 모두 Apple(Flutter)과 Android 네이티브(Jetpack Compose)로 동시 운영하며, 영어, 한국어, 일본어, 독일어, 프랑스어, 아랍어 RTL을 지원합니다.</p>
+          </div>
+          <div class="faq-item">
+            <h3 class="faq-q" data-i18n="q4">아이디어 제안이나 버그 제보는 어디로 보내나요?</h3>
+            <p class="faq-a" data-i18n="a4">앱 안의 정보 화면에서 메일 보내기를 누르시거나 lionandthelab@gmail.com으로 보내 주세요. 모든 의견을 직접 읽고 업데이트에 반영합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-band">
+      <div class="wrap statement-inner">
+        <h2 class="statement-title" data-i18n="closeTitle">가장 먼저 여는 도구. 광고와 구독 없이.</h2>
+        <a class="btn btn--primary" href="#catalog" data-jump-filter="free" data-i18n="closeCta">무료 12종 시작하기</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <h3 class="footer-head" data-i18n="fAbout">바로 / Baro</h3>
+          <p data-i18n="fAboutBody">광고와 구독 없이 기기 내부 중심으로 작동하는 21가지 일상 유틸리티를 만듭니다.</p>
+        </div>
+        <div>
+          <h3 class="footer-head" data-i18n="fLinks">바로가기</h3>
+          <ul class="footer-links">
+            <li><a href="#catalog" data-jump-filter="free" data-i18n="navFree">무료 12종</a></li>
+            <li><a href="#catalog" data-jump-filter="all" data-i18n="navAll">전체 21종</a></li>
+            <li><a href="#why" data-i18n="navWhy">원칙</a></li>
+            <li><a href="#faq" data-i18n="navFaq">질문</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-head" data-i18n="fContact">지원 및 문의</h3>
+          <ul class="footer-links">
+            <li><a href="mailto:lionandthelab@gmail.com">lionandthelab@gmail.com</a></li>
+            <li data-i18n="fPrivacy">개인정보 원칙: 광고·분석 SDK 0개 · 외부 폰트 호출 없음</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-copy" data-i18n="fCopy">© 2026 Baro / lionandthelab.</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var I18N = {"ko": {"dir": "ltr", "title": "바로 (Baro): 구독 없는 21가지 일상 도구", "skip": "본문으로 건너뛰기", "wordmark": "바로", "wordmarkSub": "Baro", "navFree": "무료 12종", "navAll": "전체 21종", "navWhy": "원칙", "navFaq": "질문", "heroTitle": "구독 없는 21가지 일상 도구", "heroLead": "광고·추적·가입 없이 기기 안에서 작동합니다. 19종은 네트워크 권한 자체가 없으며, 2종 예외는 아래 FAQ에 투명하게 적었습니다.", "ctaFree": "무료 12종 바로 보기", "ctaAll": "전체 21종 탐색", "fig1Num": "21", "fig1Lbl": "오프라인 중심 도구", "fig2Num": "12", "fig2Lbl": "무료 다운로드 (9종 완전 무료)", "fig3Num": "6", "fig3Lbl": "언어와 아랍어 RTL", "whyTitle": "왜 직접 21개를 만들었나", "whyDesc": "단순한 스캐너와 QR 앱에 주간 구독과 전면 광고가 붙는 현실이 지겨웠습니다.", "p1Title": "일반 구독 유틸리티", "p1k1": "결제", "p1v1": "매주 또는 매달 자동 결제 유도", "p1k2": "광고", "p1v2": "실행할 때마다 전면 광고 대기", "p1k3": "데이터", "p1v3": "계정 가입과 외부 클라우드 업로드", "p1k4": "오프라인", "p1v4": "인터넷 끊기면 주요 기능 중단", "p2Title": "바로 / Baro", "p2k1": "결제", "p2v1": "9종 완전 무료 · 선택 팩/Pro도 1회 $0.99~$3.99", "p2k2": "광고", "p2v2": "광고 SDK와 추적 코드 0개 (이 페이지도 외부 폰트 호출 없음)", "p2k3": "데이터", "p2v3": "가입 없음, 기기 내부에만 저장", "p2k4": "오프라인", "p2v4": "19종 인터넷 권한 제거 (2종 예외 아래 명시)", "catTitle": "전체 21종 카탈로그", "catDesc": "iOS와 Android에서 동일한 프라이버시 원칙으로 운영합니다. 언어 전환 시 앱 화면 캡처도 함께 바뀝니다.", "tabAll": "전체 21", "tabFree": "무료 다운로드 12", "tabPro": "심화 / 유료 9", "searchPh": "도구 이름으로 검색 (예: 수평계, QR)", "tiers": {"free_pure": "양대 마켓 완전 무료", "free_pack": "iOS 무료 · Play 무료(선택 팩)", "pro_iap": "Play 무료(선택 Pro) · iOS $0.99", "pro_only": "Play 무료 · iOS $0.99"}, "empty": "조건에 맞는 도구가 없습니다. 검색어를 지우고 다시 확인해 보세요.", "faqTitle": "자주 묻는 질문", "faqDesc": "설치 전에 확인하시면 좋은 네트워크 예외와 결제 구조를 그대로 적었습니다.", "q1": "진짜 비행기 모드에서 되나요? 예외는 없나요?", "a1": "21종 중 19종은 Android manifest에서도 INTERNET 권한을 제거한 완전 오프라인 앱이며, 모든 앱에 광고·분석 SDK가 없습니다. 예외는 2건입니다: (1) 번역기는 최초 1회 언어당 약 30MB 오프라인 번역 팩 다운로드 시 인터넷이 필요하며, 다운로드 후에는 오프라인으로 작동합니다. (2) Android 메트로놈은 선택 기능인 YouTube 링크 BPM 조회용 인터넷 권한이 있습니다(기본 박자·트레이너는 오프라인 작동, iOS는 네트워크 호출 없음).", "q2": "무료 12종과 인앱 구매(IAP) 구조는 어떻게 되나요?", "a2": "iOS는 12종이 $0.00(인앱 구매 0), 9종이 $0.99입니다. Google Play는 21종 모두 무료 다운로드이며, 10종은 인앱 구매가 아예 없습니다(Track A 9종 + 소리 알림). 나머지 11종에는 선택적 1회성 확장 팩 또는 Pro($0.99~$3.99)가 있습니다: 카운터·전광판·음성 받아쓰기 $0.99, 근무표·돋보기·암기 카드·번역기·소음측정기 $1.99, 메트로놈·튜너 $2.99, 문서 스캐너 $3.99.", "q3": "iOS와 Android 기능이 같은가요?", "a3": "21종 모두 Apple(Flutter)과 Android 네이티브(Jetpack Compose)로 동시 운영하며, 영어, 한국어, 일본어, 독일어, 프랑스어, 아랍어 RTL을 지원합니다.", "q4": "아이디어 제안이나 버그 제보는 어디로 보내나요?", "a4": "앱 안의 정보 화면에서 메일 보내기를 누르시거나 lionandthelab@gmail.com으로 보내 주세요. 모든 의견을 직접 읽고 업데이트에 반영합니다.", "closeTitle": "가장 먼저 여는 도구. 광고와 구독 없이.", "closeCta": "무료 12종 시작하기", "fAbout": "바로 / Baro", "fAboutBody": "광고와 구독 없이 기기 내부 중심으로 작동하는 21가지 일상 유틸리티를 만듭니다.", "fLinks": "바로가기", "fContact": "지원 및 문의", "fPrivacy": "개인정보 원칙: 광고·분석 SDK 0개 · 외부 폰트 호출 없음", "fCopy": "© 2026 Baro / lionandthelab."}, "en": {"dir": "ltr", "title": "Baro: 21 Ad-Free, Offline-First Utility Apps", "skip": "Skip to main content", "wordmark": "Baro", "wordmarkSub": "바로", "navFree": "12 Free", "navAll": "All 21", "navWhy": "Principles", "navFaq": "FAQ", "heroTitle": "21 tools with zero subscriptions", "heroLead": "No ads, no trackers, no accounts. 19 apps strip internet permission entirely; the 2 exceptions are listed plainly below.", "ctaFree": "Browse 12 free apps", "ctaAll": "Explore all 21", "fig1Num": "21", "fig1Lbl": "Offline-first tools", "fig2Num": "12", "fig2Lbl": "Free downloads (9 with 0 IAP)", "fig3Num": "6", "fig3Lbl": "Locales incl. Arabic", "whyTitle": "Why build 21 small utilities", "whyDesc": "Basic scanners and QR readers should not demand weekly subscriptions or full-screen ads.", "p1Title": "Typical utility apps", "p1k1": "Pricing", "p1v1": "Weekly or monthly subscription traps", "p1k2": "Ads", "p1v2": "Full-screen popups on every launch", "p1k3": "Data", "p1v3": "Forced signup and cloud uploads", "p1k4": "Offline", "p1v4": "Break when you lose signal", "p2Title": "Baro", "p2k1": "Pricing", "p2v1": "9 completely free; optional 1-time packs $0.99–$3.99", "p2k2": "Ads", "p2v2": "Zero ad or analytics SDKs (this page loads zero external fonts)", "p2k3": "Data", "p2v3": "No account, stored on your phone", "p2k4": "Offline", "p2v4": "19 apps strip INTERNET permission (2 exceptions below)", "catTitle": "All 21 utility apps", "catDesc": "Maintained for iOS and Android under one privacy contract. Screenshots switch with the selected language.", "tabAll": "All 21", "tabFree": "Free downloads 12", "tabPro": "Specialist / Paid 9", "searchPh": "Search apps (e.g. Level, QR, Tuner)", "tiers": {"free_pure": "Free on both stores", "free_pack": "Free (optional pack on Play)", "pro_iap": "Play Free (Pro IAP) · iOS $0.99", "pro_only": "Play Free · iOS $0.99"}, "empty": "No tools match your search. Clear the filter to see all 21 apps.", "faqTitle": "Common questions", "faqDesc": "Plain details on the two network exceptions and current store pricing.", "q1": "Do all 21 work in airplane mode? Any exceptions?", "a1": "Nineteen apps remove the Android INTERNET permission outright, and none of the 21 ship ad or analytics SDKs. Two exceptions exist: (1) Translator needs a one-time ~30 MB per-language offline model download before running offline. (2) Android Metronome keeps INTERNET permission for optional YouTube link BPM lookup (core metronome and trainer work offline; iOS Metronome makes no network calls).", "q2": "How do the 12 free apps and one-time purchases work?", "a2": "On iOS, 12 apps are $0.00 (0 IAP) and 9 are $0.99. On Google Play, all 21 are free downloads: 10 have zero IAP (9 essentials + Sound Alert), and 11 offer an optional one-time pack or Pro unlock ($0.99–$3.99): Counter, LED Banner, and Voice Notes $0.99; Shift Calendar, Magnifier, Flashcards, Translator, and Decibel Meter $1.99; Metronome and Tuner $2.99; Doc Scanner $3.99.", "q3": "Are iOS and Android kept in sync?", "a3": "All 21 ship natively on iOS (Flutter) and Android (Jetpack Compose) with English, Korean, Japanese, German, French, and Arabic RTL.", "q4": "Where can I request a feature or report a bug?", "a4": "Email lionandthelab@gmail.com or open the About sheet inside any app. Every message is read directly.", "closeTitle": "The tools you reach for first. No ads, no subscriptions.", "closeCta": "Start with 12 free apps", "fAbout": "Baro", "fAboutBody": "Small, trustworthy offline-first utilities for iOS and Android with zero ads and zero tracking.", "fLinks": "Links", "fContact": "Support", "fPrivacy": "Privacy: zero ad/analytics SDKs · zero external font requests", "fCopy": "© 2026 Baro / lionandthelab."}, "ar": {"dir": "rtl", "title": "فوراً (Baro): 21 أداة يومية بلا إعلانات ولا اشتراكات", "skip": "انتقل إلى المحتوى الرئيسي", "wordmark": "فوراً", "wordmarkSub": "Baro", "navFree": "12 مجانية", "navAll": "الكل 21", "navWhy": "المبادئ", "navFaq": "أسئلة", "heroTitle": "21 أداة يومية بلا اشتراكات", "heroLead": "بلا إعلانات وبلا تتبع وبلا حسابات. 19 تطبيقاً بلا إذن إنترنت إطلاقاً، والاستثناءان موضحان أدناه.", "ctaFree": "تصفّح 12 تطبيقاً مجانياً", "ctaAll": "استكشف الكل 21", "fig1Num": "21", "fig1Lbl": "أداة محلية", "fig2Num": "12", "fig2Lbl": "تحميل مجاني (9 بلا مشتريات)", "fig3Num": "6", "fig3Lbl": "لغات مع دعم العربية", "whyTitle": "لماذا بنينا 21 أداة صغيرة", "whyDesc": "لا ينبغي لتطبيق ماسح بسيط أو قارئ QR أن يفرض اشتراكاً أسبوعياً وإعلانات مزعجة.", "p1Title": "التطبيقات المعتادة", "p1k1": "السعر", "p1v1": "اشتراكات أسبوعية أو شهرية متكررة", "p1k2": "الإعلانات", "p1v2": "نوافذ إعلانية عند كل فتح", "p1k3": "البيانات", "p1v3": "حساب إجباري ورفع للسحابة", "p1k4": "دون اتصال", "p1v4": "تتعطل عند انقطاع الشبكة", "p2Title": "Baro / فوراً", "p2k1": "السعر", "p2v1": "9 مجانية بالكامل وحزم اختيارية لمرة واحدة من 0.99 إلى 3.99 دولار", "p2k2": "الإعلانات", "p2v2": "صفر إعلانات وصفر تتبع (بلا خطوط خارجية هنا أيضاً)", "p2k3": "البيانات", "p2v3": "بلا حساب وكل شيء محفوظ على هاتفك", "p2k4": "دون اتصال", "p2v4": "19 تطبيقاً بلا إذن إنترنت (استثناءان أدناه)", "catTitle": "جميع الأدوات الـ 21", "catDesc": "متاحة على iOS وAndroid بنفس مبدأ الخصوصية. تتبدل صور الشاشة تلقائياً حسب اللغة المختارة.", "tabAll": "الكل 21", "tabFree": "تحميل مجاني 12", "tabPro": "متقدمة / مدفوعة 9", "searchPh": "ابحث باسم الأداة (مثل: QR، ميزان)", "tiers": {"free_pure": "مجاني بالكامل على المتجرين", "free_pack": "مجاني (حزمة اختيارية على Play)", "pro_iap": "Play مجاني (ترقية) · iOS $0.99", "pro_only": "Play مجاني · iOS $0.99"}, "empty": "لا توجد أدوات مطابقة لبحثك. امسح البحث لعرض جميع التطبيقات.", "faqTitle": "الأسئلة الشائعة", "faqDesc": "تفاصيل واضحة عن الاستثناءين الخاصين بالإنترنت والأسعار الحالية.", "q1": "هل تعمل جميعها في وضع الطيران؟ وهل هناك استثناءات؟", "a1": "19 تطبيقاً تزيل إذن الإنترنت تماماً على Android، ولا يحتوي أي من التطبيقات الـ 21 على أدوات إعلانات أو تتبع. هناك استثناءان فقط: (1) يحتاج المترجم إلى تنزيل حزمة اللغة (حوالي 30MB) مرة واحدة قبل العمل دون اتصال. (2) يحتفظ ميترونوم Android بإذن الإنترنت لميزة اختيارية وهي البحث عن BPM عبر رابط YouTube (الإيقاع الأساسي يعمل دون إنترنت، ونسخة iOS بلا اتصال بالشبكة).", "q2": "كيف تعمل التطبيقات المجانية والمشتريات داخل التطبيق؟", "a2": "على iOS، 12 تطبيقاً مجانياً (بلا مشتريات) و9 بسعر 0.99 دولار. على Google Play جميع التطبيقات مجانية للتحميل: 10 بلا أي مشتريات داخل التطبيق (9 أساسية + معرف الأصوات)، و11 توفر ترقية اختيارية لمرة واحدة (من 0.99 إلى 3.99 دولار): العدّاد ولافتة LED وتحويل الصوت 0.99 دولار؛ المناوبات والمكبّر والبطاقات والمترجم ومقياس الضوضاء 1.99 دولار؛ الميترونوم والموالف 2.99 دولار؛ ماسح المستندات 3.99 دولار.", "q3": "هل تتطابق نسخ iOS وAndroid؟", "a3": "نعم، وتعمل جميعها باللغات الست بما فيها العربية من اليمين إلى اليسار.", "q4": "أين أرسل اقتراحاً أو بلاغاً عن خلل؟", "a4": "راسلنا عبر lionandthelab@gmail.com أو من شاشة المعلومات داخل أي تطبيق.", "closeTitle": "الأدوات التي تفتحها أولاً. بلا إعلانات ولا اشتراكات.", "closeCta": "ابدأ بـ 12 تطبيقاً مجانياً", "fAbout": "Baro / فوراً", "fAboutBody": "21 أداة يومية موثوقة تعمل محلياً وبلا إعلانات أو تتبع.", "fLinks": "روابط سريعة", "fContact": "الدعم والتواصل", "fPrivacy": "الخصوصية: صفر SDKs للإعلانات أو التتبع · بلا خطوط خارجية", "fCopy": "© 2026 Baro / lionandthelab."}};
+      var currentLang = "ko";
+      var currentFilter = "all";
+
+      function applyLang(lang) {
+        if (!I18N[lang]) lang = "ko";
+        currentLang = lang;
+        var dict = I18N[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = dict.dir;
+        document.title = dict.title;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          var k = el.getAttribute("data-i18n");
+          if (dict[k]) el.textContent = dict[k];
+        });
+        document.querySelectorAll("[data-i18n-ph]").forEach(function (el) {
+          var k = el.getAttribute("data-i18n-ph");
+          if (dict[k]) el.setAttribute("placeholder", dict[k]);
+        });
+        document.querySelectorAll("[data-i18n-tier]").forEach(function (el) {
+          var t = el.getAttribute("data-i18n-tier");
+          if (dict.tiers && dict.tiers[t]) el.textContent = dict.tiers[t];
+        });
+        document.querySelectorAll(".app-name, .app-summary").forEach(function (el) {
+          var v = el.getAttribute("data-" + lang);
+          if (v) el.textContent = v;
+        });
+        document.querySelectorAll("img[data-shot]").forEach(function (img) {
+          var shot = img.getAttribute("data-shot");
+          img.setAttribute("src", "assets/shots/" + lang + "/" + shot + ".jpg");
+          var altText = img.getAttribute("data-alt-" + lang);
+          if (altText) img.setAttribute("alt", altText);
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
+        });
+      }
+
+      function applyFilter() {
+        var q = (document.getElementById("app-search").value || "").trim().toLowerCase();
+        var shown = 0;
+        document.querySelectorAll(".app-item").forEach(function (card) {
+          var tier = card.getAttribute("data-tier");
+          var hay = card.getAttribute("data-search") || "";
+          var okTier = currentFilter === "all" || tier === currentFilter;
+          var okQ = !q || hay.indexOf(q) !== -1;
+          var show = okTier && okQ;
+          card.hidden = !show;
+          if (show) shown += 1;
+        });
+        document.getElementById("empty-state").hidden = shown > 0;
+        document.querySelectorAll(".filter-tab").forEach(function (tab) {
+          tab.setAttribute("aria-pressed", tab.getAttribute("data-filter") === currentFilter ? "true" : "false");
+        });
+      }
+
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () { applyLang(btn.getAttribute("data-lang")); });
+      });
+      document.querySelectorAll(".filter-tab").forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          currentFilter = tab.getAttribute("data-filter");
+          applyFilter();
+        });
+      });
+      document.querySelectorAll("[data-jump-filter]").forEach(function (link) {
+        link.addEventListener("click", function () {
+          currentFilter = link.getAttribute("data-jump-filter");
+          applyFilter();
+        });
+      });
+      document.getElementById("app-search").addEventListener("input", applyFilter);
+
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get("lang");
+      if (qLang && I18N[qLang]) applyLang(qLang);
+      var qFilter = params.get("filter");
+      if (qFilter === "free" || qFilter === "pro" || qFilter === "all") {
+        currentFilter = qFilter;
+        applyFilter();
+      }
+    })();
+  </script>
+</body>
+</html>
